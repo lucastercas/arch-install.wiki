@@ -1,6 +1,6 @@
 # Network
 
-``bash
+```bash
 $ iwctl
 [iwd]# device list
 [iwd]# station <device> scan
